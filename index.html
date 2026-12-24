@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shihao Jia (贾石浩)</title>
+<meta name="description" content="Shihao Jia, master's student at the School of Computer Science and Technology, Beijing Institute of Technology. Research interest: autonomous scientific discovery.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1b211e;
+    --muted: #5a655f;
+    --line: #dce2de;
+    --accent: #00663a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141816;
+      --text: #e4e9e6;
+      --muted: #9ba8a1;
+      --line: #2e3632;
+      --accent: #6fcf9f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial,
+      "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main {
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: clamp(2.5rem, 9vw, 6rem) 1.5rem 4rem;
+  }
+  p { margin: 0; }
+  a {
+    color: var(--accent);
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+  }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  header { margin-bottom: 3rem; }
+  h1 {
+    margin: 0 0 0.75rem;
+    font-size: clamp(2.25rem, 7vw, 3.25rem);
+    line-height: 1.15;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+  }
+  h1 span {
+    display: inline-block;
+    margin-left: 0.3em;
+    color: var(--accent);
+    font-size: 0.62em;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+  }
+  .affiliation { color: var(--muted); }
+  .email { margin-top: 0.75rem; }
+
+  section {
+    display: grid;
+    grid-template-columns: 9rem 1fr;
+    gap: 0.5rem 2rem;
+    padding: 1.75rem 0;
+    border-top: 1px solid var(--line);
+  }
+  h2 { margin: 0; font-size: 1.0625rem; line-height: inherit; font-weight: 650; }
+  .content { max-width: 62ch; }
+  .content p + p { margin-top: 0.75rem; }
+  .nowrap { white-space: nowrap; }
+  .title { font-weight: 600; }
+  .content .detail { margin-top: 0; color: var(--muted); }
+  .detail strong { color: var(--text); font-weight: 600; }
+
+  @media (max-width: 36rem) {
+    section { grid-template-columns: 1fr; }
+  }
+  @media print {
+    main { padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Shihao Jia <span lang="zh-CN">贾石浩</span></h1>
+    <p class="affiliation">Master's student, School of Computer Science and Technology<br>Beijing Institute of Technology</p>
+    <p class="email"><a href="mailto:jsh27@qq.com">jsh27@qq.com</a></p>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <div class="content">
+      <p>I am a master's student at Beijing Institute of Technology, advised by Lizhong Ding <span class="nowrap">(<span lang="zh-CN">丁立中</span>).</span></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Research</h2>
+    <div class="content">
+      <p>My research interest is autonomous scientific discovery.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <div class="content">
+      <p class="title"><a href="https://openreview.net/forum?id=bLgkkEGgBy">Learning for Highly Faithful Explainability</a></p>
+      <p class="detail">Yuhan Guo, Lizhong Ding, <strong>Shihao Jia</strong>, Yanyu Ren, Pengqi Li, Jiarun Fu, Changsheng Li, Ye Yuan, Guoren Wang</p>
+      <p class="detail">ICLR 2026, <a href="https://iclr.cc/virtual/2026/poster/10008619">poster</a></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="content">
+      <p class="title">Beijing Institute of Technology</p>
+      <p class="detail">Master's student, School of Computer Science and Technology, <span class="nowrap">2026&ndash;present</span></p>
+      <p class="detail">Undergraduate, Computer Science and Technology, <span class="nowrap">2022&ndash;2026</span></p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
